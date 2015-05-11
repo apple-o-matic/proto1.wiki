@@ -1,4 +1,5 @@
-Welcome to the Apple-O-Matic MIT SDM Spring Term project prototype wiki.  The Apple-O-Matic Service has the following goal:
+![](https://github.com/apple-o-matic/proto1/blob/master/system_architecture/OperationConcept-FeedingChildren.png)Welcome to the Apple-O-Matic MIT SDM Spring Term project prototype wiki.  
+The Apple-O-Matic Service has the following goal:
 * To satisfy a child’s hunger quickly and nutritiously
 * By providing elementary students with an apple at the end of the school day
 * Using a community-sponsored Apple-O-Matic service using donated resources and based out of a centralized enterprise.
