@@ -17,4 +17,4 @@ Implement this concept of oepration to feed children in your comminity.
 8. Repeat from step 2 as needed.
 
 Try out the tablet app to enhance the function of distributing apples.
-http://ai2.appinventor.mit.edu/#5775598984101888
+[http://ai2.appinventor.mit.edu/#5775598984101888](http://ai2.appinventor.mit.edu/#5775598984101888)
