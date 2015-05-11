@@ -1,3 +1,3 @@
-Welcome to the project design wiki!
+Read the [Apple-o-matic Service project overview](https://github.com/apple-o-matic/proto1/blob/master/Apple-o-matic_Service.pptx) to learn more about the project.
 
-All design documents are located at [OneDrive SDM ESD.413 Team 25 Folder](https://onedrive.live.com/?cid=63EBB761C01C425F&id=63EBB761C01C425F%21425&ithint=folder,png&authkey=!ANrafUCZcm1bF-I)
+
